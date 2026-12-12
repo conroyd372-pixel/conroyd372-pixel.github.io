@@ -697,3 +697,16 @@ blockquote.script p{margin:0}
      2026-11-19 footer lane). */
   footer.site .foot-logo img{height:22px}
 }
+/* CEO vet 2026-12-12: every tap target >=44x44, real boxes, no
+   negative margins (overlap rule). */
+a.logo{display:inline-flex;align-items:center;min-height:44px;min-width:44px}
+footer.site .sf-legal-links a{min-width:44px;justify-content:center}
+.prose a,.answer-box a{display:inline-flex;align-items:center;min-height:44px;vertical-align:middle}
+.crumb a,.breadcrumb a{display:inline-flex;align-items:center;min-height:44px;min-width:44px;justify-content:center}
+.sec-head .more{min-height:44px}
+.prod-card h3 a,.result-item h3 a{display:inline-flex;align-items:center;min-height:44px}
+li>a{display:inline-flex;align-items:center;min-height:44px}
+p a{display:inline-flex;align-items:center;min-height:44px;vertical-align:middle}
+a{display:inline-flex;align-items:center;min-height:44px;vertical-align:middle}
+a.pimg,footer.site .sf-flink{display:flex}
+nav a{min-width:44px;justify-content:center}
